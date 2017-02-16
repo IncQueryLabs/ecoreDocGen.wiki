@@ -2,7 +2,7 @@ Welcome to the ecoreDocGen wiki!
 
 ## Downloads
 
-* Release: http://static.incquerylabs.com/projects/ecoredocgen/release (not yet available)
+* Release: http://static.incquerylabs.com/projects/ecoredocgen/release
 * Milestones: http://static.incquerylabs.com/projects/ecoredocgen/milestone
 * CI: http://static.incquerylabs.com/projects/ecoredocgen/update
 
